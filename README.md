@@ -45,3 +45,5 @@
 | DoQ | `quic://doh.best` | `quic://dns.doh.best` |
 
 iOS 使用者可直接安裝描述檔：[DoH 描述檔](https://file.doh.best/doh.mobileconfig)／[DoT 描述檔](https://file.doh.best/dot.mobileconfig)
+
+Android 使用者：設定 → 網路與網際網路 → 私人 DNS → 選擇「私人 DNS 供應商主機名稱」，填入 `doh.best` 即可。
