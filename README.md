@@ -47,3 +47,39 @@
 iOS 使用者可直接安裝描述檔：[DoH 描述檔](https://file.doh.best/doh.mobileconfig)／[DoT 描述檔](https://file.doh.best/dot.mobileconfig)
 
 Android 使用者：設定 → 網路與網際網路 → 私人 DNS → 選擇「私人 DNS 供應商主機名稱」，填入 `doh.best` 即可。
+
+---
+
+# doh.best — Encrypted DNS based in Taiwan
+
+**Fast, clean, and private.** doh.best is a free public DNS service with its primary server in Taiwan and a backup in Singapore, supporting DNS-over-HTTPS (DoH), DNS-over-TLS (DoT), and DNS-over-QUIC (DoQ). Every query is encrypted in transit.
+
+## Why doh.best?
+
+### ⚡ Taiwan-based, built for speed
+The primary server is located in Taiwan, so latency for Taiwan users is far lower than overseas public DNS. Popular domains are proactively prefetched into cache, and around 90% of queries are answered directly from cache.
+
+### 🛡️ Ads, trackers, and scams blocked
+Seven filter lists, checked for updates every hour: HaGeZi Pro, HaGeZi Threat Intelligence Feeds (mini), Rosti Threat Intelligence, Phishing URL Blocklist, LowTechFilter, LowTechFilter TW165 (Taiwan's 165 anti-fraud scam list), and our own doh.best list.
+
+### 🔒 Privacy by design
+- Queries are resolved by our own recursive resolver directly against authoritative servers — **never forwarded to Google, Cloudflare, or any third party**
+- **No full IP addresses logged**: client IPs are anonymized before being written to logs
+- **Query logs kept for 12 hours only**, for maintenance and troubleshooting, then automatically deleted
+- **ECS disabled**: your IP subnet is not leaked to authoritative servers
+
+### ✅ DNSSEC and dual-server redundancy
+- **DNSSEC validation** protects against DNS hijacking and cache poisoning
+- **Taiwan + Singapore redundancy**: both servers monitor and back up each other; configuring both endpoints is recommended
+- **Rate limiting** prevents abuse and amplification attacks
+
+## Get started
+
+| Protocol | Primary (Taiwan) | Backup (Singapore) |
+|---|---|---|
+| DoH | `https://doh.best/dns-query` | `https://dns.doh.best/dns-query` |
+| DoT | `tls://doh.best` | `tls://dns.doh.best` |
+| DoQ | `quic://doh.best` | `quic://dns.doh.best` |
+
+iOS: install the [DoH profile](https://file.doh.best/doh.mobileconfig) or [DoT profile](https://file.doh.best/dot.mobileconfig).
+Android: Settings → Network & internet → Private DNS → Private DNS provider hostname → `doh.best`.
