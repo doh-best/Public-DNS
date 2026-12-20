@@ -80,6 +80,12 @@ Seven filter lists, checked for updates every hour: HaGeZi Pro, HaGeZi Threat In
 - **Taiwan + Singapore redundancy**: both servers monitor and back up each other; configuring both endpoints is recommended
 - **Rate limiting** prevents abuse and amplification attacks
 
+## Transparency
+
+- Service status: [status.doh.best](https://status.doh.best) (live availability, publicly viewable)
+- Privacy: [doh.best/privacy](https://doh.best/privacy)
+- Security contact: [security.txt](https://doh.best/.well-known/security.txt) (RFC 9116), or open a GitHub Issue
+
 ## Get started
 
 | Protocol | Primary (Taiwan) | Backup (Singapore) |
@@ -90,9 +96,3 @@ Seven filter lists, checked for updates every hour: HaGeZi Pro, HaGeZi Threat In
 
 iOS: install the [DoH profile](https://file.doh.best/doh.mobileconfig) or [DoT profile](https://file.doh.best/dot.mobileconfig).
 Android: Settings → Network & internet → Private DNS → Private DNS provider hostname → `doh.best`.
-
-## Transparency
-
-- Service status: [status.doh.best](https://status.doh.best) (live availability, publicly viewable)
-- Privacy: [doh.best/privacy](https://doh.best/privacy)
-- Security contact: [security.txt](https://doh.best/.well-known/security.txt) (RFC 9116), or open a GitHub Issue
