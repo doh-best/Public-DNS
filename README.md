@@ -54,6 +54,13 @@ Android 使用者：設定 → 網路與網際網路 → 私人 DNS → 選擇�
 
 **Fast, clean, and private.** doh.best is a free public DNS service with its primary server in Taiwan and a backup in Singapore, supporting DNS-over-HTTPS (DoH), DNS-over-TLS (DoT), and DNS-over-QUIC (DoQ). Every query is encrypted in transit.
 
+## 透明與信任
+
+- 服務狀態：[status.doh.best](https://status.doh.best)（即時可用率，公開查詢）
+- 隱私說明：[doh.best/privacy](https://doh.best/privacy)
+- 安全回報：[security.txt](https://doh.best/.well-known/security.txt)（RFC 9116），或直接開 GitHub Issue
+
+
 ## Why doh.best?
 
 ### ⚡ Taiwan-based, built for speed
@@ -83,3 +90,9 @@ Seven filter lists, checked for updates every hour: HaGeZi Pro, HaGeZi Threat In
 
 iOS: install the [DoH profile](https://file.doh.best/doh.mobileconfig) or [DoT profile](https://file.doh.best/dot.mobileconfig).
 Android: Settings → Network & internet → Private DNS → Private DNS provider hostname → `doh.best`.
+
+## Transparency
+
+- Service status: [status.doh.best](https://status.doh.best) (live availability, publicly viewable)
+- Privacy: [doh.best/privacy](https://doh.best/privacy)
+- Security contact: [security.txt](https://doh.best/.well-known/security.txt) (RFC 9116), or open a GitHub Issue
