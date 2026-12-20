@@ -36,6 +36,13 @@
 - **台灣＋新加坡雙機互為備援**：兩台伺服器互相監控、互為備援，建議同時設定備援端點，單台故障仍可解析
 - **速率限制**：防止濫用與放大攻擊，保障所有使用者
 
+## 透明與信任
+
+- 服務狀態：[status.doh.best](https://status.doh.best)（即時可用率，公開查詢）
+- 隱私說明：[doh.best/privacy](https://doh.best/privacy)
+- 安全回報：[security.txt](https://doh.best/.well-known/security.txt)（RFC 9116），或直接開 GitHub Issue
+
+
 ## 開始使用
 
 | 協定 | 主伺服器（台灣） | 備援（新加坡） |
@@ -53,13 +60,6 @@ Android 使用者：設定 → 網路與網際網路 → 私人 DNS → 選擇�
 # doh.best — Encrypted DNS based in Taiwan
 
 **Fast, clean, and private.** doh.best is a free public DNS service with its primary server in Taiwan and a backup in Singapore, supporting DNS-over-HTTPS (DoH), DNS-over-TLS (DoT), and DNS-over-QUIC (DoQ). Every query is encrypted in transit.
-
-## 透明與信任
-
-- 服務狀態：[status.doh.best](https://status.doh.best)（即時可用率，公開查詢）
-- 隱私說明：[doh.best/privacy](https://doh.best/privacy)
-- 安全回報：[security.txt](https://doh.best/.well-known/security.txt)（RFC 9116），或直接開 GitHub Issue
-
 
 ## Why doh.best?
 
