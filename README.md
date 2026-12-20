@@ -13,10 +13,6 @@ https://doh.best/dns-query
 ```
 tls://doh.best
 ```
-## DNS over QUIC
-```
-quic://doh.best
-```
 
 ---
 
