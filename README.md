@@ -1,42 +1,47 @@
+# doh.best — 台灣在地的加密 DNS
 
-## DNS
+**快、乾淨、保護隱私。** doh.best 是免費的公開 DNS 服務，主伺服器位於台灣，備援位於新加坡，支援 DoH、DoT、DoQ 三種加密傳輸，讓你的每一次查詢都不被竊聽、不被追蹤。
 
-[IOS DoH 描述檔](https://file.doh.best/doh.mobileconfig)
+## 為什麼選擇 doh.best？
 
-[IOS DoT 描述檔](https://file.doh.best/dot.mobileconfig)
+### ⚡ 台灣在地，速度優先
+主伺服器就在台灣，查詢延遲遠低於境外公共 DNS。系統會主動預熱熱門網域快取，約九成查詢直接由快取回應，開啟網頁幾乎無感等待。
 
-## DNS-over-HTTPS
-```
-https://doh.best/dns-query
-```
-## DNS over TLS
-```
-tls://doh.best
-```
+### 🛡️ 廣告、追蹤、詐騙一次擋
+內建 7 份過濾清單，每小時自動更新：
 
----
-
-## 過濾清單
-
-目前 doh.best / dns.doh.best 使用以下過濾清單（2026-12-20 更新）：
-
-- doh.best（自維護）
+- **HaGeZi Pro** — 廣告與追蹤器
+  https://raw.githubusercontent.com/hagezi/dns-blocklists/refs/heads/main/adblock/pro.txt
+- **HaGeZi 威脅情報（mini）** — 惡意與釣魚網站
+  https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/tif.mini.txt
+- **Rosti 威脅情報** — 惡意與釣魚網站
+  https://rosti.dev/feeds/adblock
+- **Phishing URL Blocklist** — 最新釣魚網站
+  https://curbengh.github.io/malware-filter/phishing-filter-agh.txt
+- **LowTechFilter** — 台灣在地清單
+  https://filter.futa.gg/hosts_abp.txt
+- **LowTechFilter TW165** — 專擋 165 反詐騙通報的詐騙網站
+  https://filter.futa.gg/TW165_abp.txt
+- **doh.best 自維護清單** — 依實際使用回報即時調整
   https://github.com/doh-best/Public-DNS/raw/main/hosts.txt
 
-- HaGeZi's Pro
-  https://raw.githubusercontent.com/hagezi/dns-blocklists/refs/heads/main/adblock/pro.txt
+### 🔒 隱私設計，不轉手他人
+- 查詢由自建解析器直接向權威伺服器解析，**不轉發給 Google、Cloudflare 等第三方**，你的查詢不會進入大型業者的資料庫
+- **不記錄完整 IP**：使用者 IP 經匿名化處理後才寫入紀錄
+- **查詢紀錄僅保留 12 小時**，且僅供維護與故障排除，之後自動刪除
+- **關閉 ECS**：不把你的 IP 網段洩漏給權威伺服器
 
-- HaGeZi Threat Intelligence Feeds - mini version
-  https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/tif.mini.txt
+### ✅ 安全驗證與雙機備援
+- **DNSSEC 驗證**：確認解析結果真實，防止 DNS 劫持與投毒
+- **台灣＋新加坡雙機互備援**：兩台伺服器互相監控、互為備援，單台故障不中斷
+- **速率限制**：防止濫用與放大攻擊，保障所有使用者
 
-- LowTechFilter
-  https://filter.futa.gg/hosts_abp.txt
+## 開始使用
 
-- LowTechFilter TW165 abp
-  https://filter.futa.gg/TW165_abp.txt
+| 協定 | 主伺服器（台灣） | 備援（新加坡） |
+|---|---|---|
+| DoH | `https://doh.best/dns-query` | `https://dns.doh.best/dns-query` |
+| DoT | `tls://doh.best` | `tls://dns.doh.best` |
+| DoQ | `quic://doh.best` | `quic://dns.doh.best` |
 
-- Rosti Threat Intelligence
-  https://rosti.dev/feeds/adblock
-
-- Phishing URL Blocklist
-  https://curbengh.github.io/malware-filter/phishing-filter-agh.txt
+iOS 使用者可直接安裝描述檔：[DoH 描述檔](https://file.doh.best/doh.mobileconfig)／[DoT 描述檔](https://file.doh.best/dot.mobileconfig)
