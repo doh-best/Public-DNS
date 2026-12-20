@@ -1,9 +1,10 @@
 ! Homepage: https://github.com/doh-best/Public-DNS
-! Last modified: 2025-12-20
+! Last modified: 2026-12-20
 @@||ads.google.com^
 @@||analytics.google.com^
 @@||apple-dns.net^
 @@||apple.com^
+@@||app.linkila.com^
 @@||cloudflareinsights.com^
 @@||cloudfront.net^
 @@||crash.steampowered.com^
@@ -25,3 +26,5 @@
 @@||www3.doubleclick.net^
 
 ||claucle.ai^
+||linki.la^
+||l.linkila.com^
