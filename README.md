@@ -51,7 +51,7 @@
 | DoT | `tls://doh.best` | `tls://dns.doh.best` |
 | DoQ | `quic://doh.best` | `quic://dns.doh.best` |
 
-iOS 使用者可直接安裝描述檔：[DoH 描述檔](https://file.doh.best/doh.mobileconfig)／[DoT 描述檔](https://file.doh.best/dot.mobileconfig)
+iOS 使用者可直接安裝描述檔：[DoH 描述檔](https://file.doh.best/doh.mobileconfig)／[DoH 描述檔（新加坡）](https://file.doh.best/dns.doh.best.mobileconfig)
 
 Android 使用者：設定 → 網路與網際網路 → 私人 DNS → 選擇「私人 DNS 供應商主機名稱」，填入 `doh.best` 即可。
 
@@ -94,5 +94,5 @@ Seven filter lists, checked for updates every hour: HaGeZi Pro, HaGeZi Threat In
 | DoT | `tls://doh.best` | `tls://dns.doh.best` |
 | DoQ | `quic://doh.best` | `quic://dns.doh.best` |
 
-iOS: install the [DoH profile](https://file.doh.best/doh.mobileconfig) or [DoT profile](https://file.doh.best/dot.mobileconfig).
+iOS: install the [DoH profile](https://file.doh.best/doh.mobileconfig) or [DoH profile (Singapore)](https://file.doh.best/dns.doh.best.mobileconfig).
 Android: Settings → Network & internet → Private DNS → Private DNS provider hostname → `doh.best`.

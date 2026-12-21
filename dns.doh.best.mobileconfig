@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>DNSSettings</key>
+			<dict>
+				<key>DNSProtocol</key>
+				<string>HTTPS</string>
+				<key>ServerURL</key>
+				<string>https://dns.doh.best/dns-query</string>
+			</dict>
+			<key>PayloadDescription</key>
+			<string>Configures device to use doh.best DNS over HTTPS (Singapore server)</string>
+			<key>PayloadDisplayName</key>
+			<string>doh.best DNS over HTTPS</string>
+			<key>PayloadIdentifier</key>
+			<string>com.apple.dnsSettings.managed.51bd2503-b4c6-46f6-a765-c258fc96bf8d</string>
+			<key>PayloadType</key>
+			<string>com.apple.dnsSettings.managed</string>
+			<key>PayloadUUID</key>
+			<string>9334f992-d854-45ec-bb7e-b4fc974f438c</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>doh.best encrypted DNS (DoH) for iOS 14 / macOS Big Sur or newer</string>
+	<key>PayloadDisplayName</key>
+	<string>doh.best DNS over HTTPS</string>
+	<key>PayloadIdentifier</key>
+	<string>7249baa7-b7cf-4a58-9c35-9cd5890b6655</string>
+	<key>PayloadRemovalDisallowed</key>
+	<false/>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>594d3f14-b651-4150-a177-ca130b88a719</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
