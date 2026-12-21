@@ -15,7 +15,7 @@
 				<key>PayloadDescription</key>
 				<string>Configures device to use AdGuard Home</string>
 				<key>PayloadDisplayName</key>
-				<string>doh.best DoH</string>
+				<string>doh.best DoH 台灣</string>
 				<key>PayloadIdentifier</key>
 				<string>com.apple.dnsSettings.managed.414a4c28-ea81-453f-b3f7-ea13d2815b9d</string>
 				<key>PayloadType</key>
@@ -29,7 +29,7 @@
 		<key>PayloadDescription</key>
 		<string>Adds AdGuard Home to macOS Big Sur and iOS 14 or newer systems</string>
 		<key>PayloadDisplayName</key>
-		<string>doh.best DoH</string>
+		<string>doh.best DoH 台灣</string>
 		<key>PayloadIdentifier</key>
 		<string>2d0562fc-b7a3-49f4-9cc0-743dd6c37cf1</string>
 		<key>PayloadRemovalDisallowed</key>
