@@ -1,6 +1,6 @@
 # doh.best — 台灣在地的加密 DNS
 
-**快、乾淨、保護隱私。** doh.best 是免費的公開 DNS 服務，主伺服器位於台灣，備援位於新加坡，支援 DoH、DoT、DoQ 三種加密傳輸，讓你的每一次查詢都加密傳輸、不被竊聽。
+**快、乾淨、保護隱私。** doh.best 是免費的公開 DNS 服務，主伺服器位於台灣，備援位於新加坡，支援 DoH、DoT 兩種加密傳輸，讓你的每一次查詢都加密傳輸、不被竊聽。
 
 ## 為什麼選擇 doh.best？
 
@@ -49,7 +49,6 @@
 |---|---|---|
 | DoH | `https://doh.best/dns-query` | `https://dns.doh.best/dns-query` |
 | DoT | `tls://doh.best` | `tls://dns.doh.best` |
-| DoQ | `quic://doh.best` | `quic://dns.doh.best` |
 
 iOS 使用者可直接安裝描述檔：[DoH 描述檔（台灣）](https://file.doh.best/doh.mobileconfig)／[DoH 描述檔（新加坡）](https://file.doh.best/dns.doh.best.mobileconfig)
 
@@ -68,7 +67,7 @@ Android 使用者：
 
 # doh.best — Encrypted DNS based in Taiwan
 
-**Fast, clean, and private.** doh.best is a free public DNS service with its primary server in Taiwan and a backup in Singapore, supporting DNS-over-HTTPS (DoH), DNS-over-TLS (DoT), and DNS-over-QUIC (DoQ). Every query is encrypted in transit.
+**Fast, clean, and private.** doh.best is a free public DNS service with its primary server in Taiwan and a backup in Singapore, supporting DNS-over-HTTPS (DoH) and DNS-over-TLS (DoT). Every query is encrypted in transit.
 
 ## Why doh.best?
 
@@ -101,7 +100,6 @@ Seven filter lists, checked for updates every hour: HaGeZi Pro, HaGeZi Threat In
 |---|---|---|
 | DoH | `https://doh.best/dns-query` | `https://dns.doh.best/dns-query` |
 | DoT | `tls://doh.best` | `tls://dns.doh.best` |
-| DoQ | `quic://doh.best` | `quic://dns.doh.best` |
 
 iOS: install the [DoH profile (Taiwan)](https://file.doh.best/doh.mobileconfig) or [DoH profile (Singapore)](https://file.doh.best/dns.doh.best.mobileconfig).
 
