@@ -53,7 +53,12 @@
 
 iOS 使用者可直接安裝描述檔：[DoH 描述檔（台灣）](https://file.doh.best/doh.mobileconfig)／[DoH 描述檔（新加坡）](https://file.doh.best/dns.doh.best.mobileconfig)
 
-安裝方式：用 Safari 點連結並允許下載 → 到「設定」頂部點「已下載描述檔」→ 安裝（8 分鐘內完成，逾時重新下載）。設定裡沒出現時，到「設定 → 一般 → VPN 與裝置管理」找，或到「檔案」App 的下載項目點該描述檔再回設定。未簽署提示屬正常。移除：設定 → 一般 → VPN 與裝置管理 → 移除描述檔。建議從首頁下載，GitHub 下載可能不會直接觸發安裝流程。
+安裝方式：
+- 直接點上方連結，用 Safari 下載並允許
+- 到「設定」頂部點「已下載描述檔」→ 安裝（8 分鐘內完成，逾時重新下載）
+- 設定裡沒出現：到「設定 → 一般 → VPN 與裝置管理」找，或到「檔案」App 下載項目點描述檔再回設定
+- 未簽署提示屬正常
+- 移除：設定 → 一般 → VPN 與裝置管理 → 移除描述檔
 
 Android 使用者：設定 → 網路與網際網路 → 私人 DNS → 選擇「私人 DNS 供應商主機名稱」，填入 `doh.best` 即可。
 
@@ -98,5 +103,10 @@ Seven filter lists, checked for updates every hour: HaGeZi Pro, HaGeZi Threat In
 
 iOS: install the [DoH profile (Taiwan)](https://file.doh.best/doh.mobileconfig) or [DoH profile (Singapore)](https://file.doh.best/dns.doh.best.mobileconfig).
 
-How to install: open the link in Safari and allow the download, then go to Settings and tap "Profile Downloaded" at the top to install (within 8 minutes, otherwise download again). If it does not appear, check Settings → General → VPN & Device Management, or tap the profile in the Files app downloads and return to Settings. The unsigned warning is normal. To remove: Settings → General → VPN & Device Management → Remove Profile. Downloading from the homepage is recommended; GitHub downloads may not trigger the install flow directly.
+How to install:
+- Tap the link above and allow the download in Safari
+- Go to Settings and tap "Profile Downloaded" at the top to install (within 8 minutes, otherwise download again)
+- If it does not appear: check Settings → General → VPN & Device Management, or tap the profile in the Files app downloads and return to Settings
+- The unsigned warning is normal
+- To remove: Settings → General → VPN & Device Management → Remove Profile
 Android: Settings → Network & internet → Private DNS → Private DNS provider hostname → `doh.best`.
