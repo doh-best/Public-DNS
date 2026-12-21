@@ -60,7 +60,9 @@ iOS 使用者可直接安裝描述檔：[DoH 描述檔（台灣）](https://file
 - 未簽署提示屬正常
 - 移除：設定 → 一般 → VPN 與裝置管理 → 移除描述檔
 
-Android 使用者：設定 → 網路與網際網路 → 私人 DNS → 選擇「私人 DNS 供應商主機名稱」，填入 `doh.best` 即可。
+Android 使用者：
+- 設定 → 網路與網際網路 → 私人 DNS → 選擇「私人 DNS 供應商主機名稱」
+- 填入 `doh.best`（台灣）或 `dns.doh.best`（新加坡）
 
 ---
 
@@ -109,4 +111,6 @@ How to install:
 - If it does not appear: check Settings → General → VPN & Device Management, or tap the profile in the Files app downloads and return to Settings
 - The unsigned warning is normal
 - To remove: Settings → General → VPN & Device Management → Remove Profile
-Android: Settings → Network & internet → Private DNS → Private DNS provider hostname → `doh.best`.
+Android:
+- Settings → Network & internet → Private DNS → Private DNS provider hostname
+- Enter `doh.best` (Taiwan) or `dns.doh.best` (Singapore)
