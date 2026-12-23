@@ -1,5 +1,5 @@
 ! Homepage: https://github.com/doh-best/Public-DNS
-! Last modified: 2026-12-20
+! Last modified: 2026-12-23
 @@||ads.google.com^
 @@||analytics.google.com^
 @@||apple-dns.net^
@@ -28,3 +28,6 @@
 ||claucle.ai^
 ||linki.la^
 ||l.linkila.com^
+||black-river-design-company.com^
+||partida777app.net^
+||j3o6u69y.sbs^
