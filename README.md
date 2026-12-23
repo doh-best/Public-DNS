@@ -33,7 +33,7 @@
 
 ### ✅ 安全驗證與雙機備援
 - **DNSSEC 驗證**：確認解析結果真實，防止 DNS 劫持與投毒
-- **台灣＋新加坡雙機互為備援**：兩台伺服器互相監控、互為備援，建議同時設定備援端點，單台故障仍可解析
+- **台灣＋新加坡雙機備援＋自動切換**：台灣主機故障時，doh.best 會自動切換至新加坡備援（約 1–2 分鐘），使用者無需更改設定；亦可同時設定備援端點
 - **速率限制**：防止濫用與放大攻擊，保障所有使用者
 
 ## 透明與信任
@@ -85,7 +85,7 @@ Seven filter lists, checked for updates every hour: HaGeZi Pro, HaGeZi Threat In
 
 ### ✅ DNSSEC and dual-server redundancy
 - **DNSSEC validation** protects against DNS hijacking and cache poisoning
-- **Taiwan + Singapore redundancy**: both servers monitor and back up each other; configuring both endpoints is recommended
+- **Taiwan + Singapore redundancy with automatic failover**: if the Taiwan server fails, doh.best automatically switches to the Singapore backup (about 1–2 minutes) with no change needed on your device; configuring both endpoints is also an option
 - **Rate limiting** prevents abuse and amplification attacks
 
 ## Transparency
