@@ -1,5 +1,7 @@
 # doh.best — 台灣在地的加密 DNS
 
+官方網站：[doh.best](https://doh.best)
+
 **快、乾淨、保護隱私。** doh.best 是免費的公開 DNS 服務，主伺服器位於台灣，備援位於新加坡，支援 DoH、DoT 兩種加密傳輸，讓你的每一次查詢都加密傳輸、不被竊聽。
 
 ## 為什麼選擇 doh.best？
@@ -66,6 +68,8 @@ Android 使用者：
 ---
 
 # doh.best — Encrypted DNS based in Taiwan
+
+Website: [doh.best](https://doh.best)
 
 **Fast, clean, and private.** doh.best is a free public DNS service with its primary server in Taiwan and a backup in Singapore, supporting DNS-over-HTTPS (DoH) and DNS-over-TLS (DoT). Every query is encrypted in transit.
 
